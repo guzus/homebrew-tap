@@ -5,21 +5,21 @@
 class Birdy < Formula
   desc "Multi-account X/Twitter CLI with account rotation, in one Go binary"
   homepage "https://github.com/guzus/birdy"
-  version "1.4.1"
+  version "1.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/guzus/birdy/releases/download/v1.4.1/birdy_darwin_amd64.tar.gz"
-      sha256 "e6c6ee744f992bec3f17b9d6e3db415fd5c2391ef9ce015ac51079f2c56bd081"
+      url "https://github.com/guzus/birdy/releases/download/v1.5.0/birdy_darwin_amd64.tar.gz"
+      sha256 "faf436bd4f8cfb628c9fa110d71e73e9bad44ce5044a281bfcc51657ed43bee7"
 
       define_method(:install) do
         bin.install "birdy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/guzus/birdy/releases/download/v1.4.1/birdy_darwin_arm64.tar.gz"
-      sha256 "d0cb8eec5d0bd41706a071e299763caf57258aeb93ea70db5b65b7c76c8387eb"
+      url "https://github.com/guzus/birdy/releases/download/v1.5.0/birdy_darwin_arm64.tar.gz"
+      sha256 "6c8bb329eed44e9a5af1d9e145a694077ac3387cdfc9c7ef0d78a44aee80ff33"
 
       define_method(:install) do
         bin.install "birdy"
@@ -29,15 +29,15 @@ class Birdy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/guzus/birdy/releases/download/v1.4.1/birdy_linux_amd64.tar.gz"
-      sha256 "cb2af80eae7d54a10a3d0f5fe662a0eb8e74a19920e6dd5f27058c2c24a07b94"
+      url "https://github.com/guzus/birdy/releases/download/v1.5.0/birdy_linux_amd64.tar.gz"
+      sha256 "fb947acca45c0ca94cef5b1bb9dbd12f025d0314abb7262ce5d3417bb3716d7c"
       define_method(:install) do
         bin.install "birdy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/guzus/birdy/releases/download/v1.4.1/birdy_linux_arm64.tar.gz"
-      sha256 "0f07bc612d7c69febd3c6e1a1065ca296f704820ac5b0a6290a433ec33e1fb4b"
+      url "https://github.com/guzus/birdy/releases/download/v1.5.0/birdy_linux_arm64.tar.gz"
+      sha256 "0045a0efbdb490becd36e18e76b344cb24cdd4d6f650ecde80db6f3aef44e065"
       define_method(:install) do
         bin.install "birdy"
       end
